@@ -1,4 +1,4 @@
-name: uw-demo
+name: uw2-coupling
 channels:
   - conda-forge
 dependencies:
@@ -12,28 +12,17 @@ dependencies:
   - pint
   - mpich
   - petsc==3.21.5
-  - petsc4py==3.21.5
-  - cython=3.*
-  - sympy
   - mesalib
   - numpy<2
   - scipy
   - mpi4py
   - h5py=*=mpi*
-  - pygments
-  - typeguard
-  - ipywidgets
-  - trame
-  - python-xxhash
   - pytest
   - nbmake
   - matplotlib
   - jupyterlab
   - jupytext
   - pip
-  - git
-  - xorg-libxft
-  - xorg-libxinerama
   - pip:
     - lavavu
     - jupyterlab
