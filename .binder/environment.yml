@@ -20,8 +20,6 @@ dependencies:
   - pytest
   - nbmake
   - matplotlib
-  - jupyterlab
-  - jupytext
   - pip
   - pip:
     - lavavu
