@@ -1,0 +1,41 @@
+name: uw-demo
+channels:
+  - conda-forge
+dependencies:
+  - python==3.11
+  - compilers
+  - pkg-config
+  - libxml2
+  - cmake
+  - swig>=4.0.0
+  - ninja
+  - pint
+  - mpich
+  - petsc==3.21.5
+  - petsc4py==3.21.5
+  - cython=3.*
+  - sympy
+  - mesalib
+  - numpy<2
+  - scipy
+  - mpi4py
+  - h5py=*=mpi*
+  - pygments
+  - typeguard
+  - ipywidgets
+  - trame
+  - python-xxhash
+  - pytest
+  - nbmake
+  - matplotlib
+  - jupyterlab
+  - jupytext
+  - pip
+  - git
+  - xorg-libxft
+  - xorg-libxinerama
+  - pip:
+    - lavavu
+    - jupyterlab
+    - jupytext
+    - "badlands @ git+https://github.com/julesghub/badlands.git@julesghub/meson-build#subdirectory=badlands"
